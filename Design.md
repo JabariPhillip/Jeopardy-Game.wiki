@@ -81,3 +81,6 @@ D — Dependency Inversion
    This makes Game more reusable and testable.
 
 🔗 Navigation
+
+[Class Diagram](Class-Diagram)
+[Implementation Details](Implementation-Details)
