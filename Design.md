@@ -83,4 +83,5 @@ D — Dependency Inversion
 🔗 Navigation
 
 [Class Diagram](Class-Diagram)
+
 [Implementation Details](Implementation-Details)
