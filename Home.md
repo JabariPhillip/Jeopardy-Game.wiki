@@ -106,8 +106,11 @@ Opening the CSV log to show timestamps + events.
 🔗 Navigation
 
 [Design](Design)
+
 [Class Diagram](Class Diagram)
+
 [Implementation Details](Implementation Details)
+
 [Testing & Results](Testing & Results)
 
 
