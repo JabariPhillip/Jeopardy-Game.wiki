@@ -48,6 +48,6 @@ ReportGenerator
 
 🔗 Navigation
 
-Design
+[Design](Design)
 
-Implementation Details
+[Implementation Details](Implementation Details)
