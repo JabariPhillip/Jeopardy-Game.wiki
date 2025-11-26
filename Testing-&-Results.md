@@ -77,8 +77,6 @@ LoggerToolTest
 * Error handling (possible failure of file access)
 * Logging errors and possible warnings.
 
-
-
 ReportGeneratorTest
 * Testing generation of end-of-game reports and their possible formats (txt, pdf, json)
 * Ensuring output file is in the correct format.
@@ -90,3 +88,29 @@ ScoreManagerTest
 * Score does not reset during gameplay.
 * Inclusion of new players and resetting of score at beginning of the game.
 * Ensure the score matches the format of the game.
+
+System Test
+* A system test was also carried out in which the following activities occurred:-
+* CSV loaded
+* 2 players included in game.
+* All questions answered(mixture of right/wrong answers and right/wrong data formats.)
+* Game-over state
+* Final report generated.
+* Game_event_log.csv created
+
+Results of System Test:-
+* CSV successfully loaded
+* Players registered in game
+* Used questions tracked accurately
+* Status Board provide update of available questions
+* Board updates accurately.
+* Incorrect data values not accepted for categories, point values and question answers.
+* No crashes.
+* Report and game event log successfully created with accurate data.
+<img width="975" height="524" alt="image" src="https://github.com/user-attachments/assets/fac02d00-b481-43f7-b6a6-cdc338c22d4d" />
+
+<img width="884" height="351" alt="image" src="https://github.com/user-attachments/assets/eace3d72-be29-4a92-8c97-2c729585c491" />
+
+
+Overall test results indicated that the Jeopardy Multi-player game performed in the manner it was intended to and met intended requirements set. 
+
